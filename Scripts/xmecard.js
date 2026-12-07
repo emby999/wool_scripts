@@ -1,7 +1,7 @@
 let obj =
   {
     "result": {
-      "imgUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/pic/pop/p0.jpeg",
+      "imgUrl": "https://raw.githubusercontent.com/emby999/wool_scripts/main/pic/pop/p0.jpeg",
       "orderBy": 0,
       "cRule": [{"key": "advTime", "sign": "=", "value": "0", "url": "www.baidu.com"}],
       "id": 465,

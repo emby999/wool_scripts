@@ -1,9 +1,3 @@
-/**
- * @author fmz200
- * @function 去除Soul的广告&解锁部分服务
- * @date 2024-06-13 00:20:00
- * @quote ZenmoFeiShi
- */
 
 const $ = new Env("soul去广告");
 let req_url = $request.url;

@@ -1,9 +1,3 @@
-/**
- * @author fmz200
- * @function 微博去广告
- * @since 2025-12-08 20:15:00
- * @date 2026-06-24 10:50:00
- */
 
 let url = $request.url;
 let body = $response.body;
@@ -137,7 +131,6 @@ try {
         continue;
       }
 
-      // 第一条微博往下的内容只要不是微博（分类、推广等），全部删除
       if (foundFeed && category !== "feed") {
         resp_data.items[i] = {};
       }
@@ -262,7 +255,6 @@ function removeCommonAds(items) {
       removeHotSearchAds(items[i].data.channel_list[0]?.group);
     }
     // 118横版广告图片 182热议话题 217错过了热词 247横版视频广告 236微博趋势
-    // 删除信息流中的图片广告、推广
     deleteCommonAndSemanticBrandParams(items[i])
   }
 }
@@ -304,7 +296,6 @@ function removePageDataAds(items) {
 
 // 删除一条微博下面的图片广告
 function deleteCommonAndSemanticBrandParams(item) {
-  // 删除信息流中的图片广告、推广
   if (item.data?.extend_info?.shopwindow_cards) {
     delete item.data.extend_info.shopwindow_cards
   }

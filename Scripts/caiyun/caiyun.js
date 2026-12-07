@@ -47,7 +47,6 @@ if (typeof $response === "undefined") {
       }
     }
   } else if (url.includes("/wrapper.cyapi.cn/v1/activity")) {
-    // 彩云推广
     if (["&type_id=A03&"]?.includes(url)) {
       // 天气助手 彩云ai
       if (obj?.interval) {

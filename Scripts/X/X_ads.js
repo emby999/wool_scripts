@@ -1,9 +1,3 @@
-/**
- * @author fmz200
- * @function X(Twitter)网页版去广告
- * @since 2026-04-26 09:30:00
- * @date 2026-06-17 15:00:00
- */
 
 const $ = new Env("X(Twitter)网页版去广告");
 let req_url = $request.url;

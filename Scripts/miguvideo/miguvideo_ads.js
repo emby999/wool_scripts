@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 咪咕视频去广告
- * @date 2025-06-27 23:00:00
- */
 
 const $ = new Env("咪咕视频去广告");
 let req_url = $request.url;

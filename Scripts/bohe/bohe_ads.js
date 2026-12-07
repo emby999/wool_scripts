@@ -1,8 +1,3 @@
-/**
- * 薄荷健康去广告
- * 移除记录页大家都在看、移除各类弹窗，移除广场横幅推广，精简代谢中心页面。
- * 2024-08-16 18:28:28
- */
 const url = $request.url;
 let obj = JSON.parse($response.body);
 

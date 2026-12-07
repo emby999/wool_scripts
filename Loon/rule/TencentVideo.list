@@ -1,10 +1,8 @@
 #!name=腾讯视频去广告
 #!desc=去除开屏，青少年，打开通知，播放，暂停等广告。提示：播放会加载10秒左右
-#!author=奶思
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/NaiSi_01.png
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/TencentVideo.list
-#!tg-channel=https://t.me/inaisi
+#!homepage=https://github.com/emby999/wool_scripts
+#!icon=https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/author/NaiSi_01.png
+#!raw-url=https://github.com/emby999/wool_scripts/raw/main/Loon/rule/TencentVideo.list
 #!date=2025-06-09 20:00:26
 #############################################
 

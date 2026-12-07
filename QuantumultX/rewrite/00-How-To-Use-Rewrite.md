@@ -40,17 +40,17 @@
 >>
 >> ⒊ 对于同一条规则，任选一种配置即可，推荐`[rewrite_remote]`。
 
-> ⏩ 话不多说，下面以本库中备份的墨鱼脚本[某度网盘倍速](https://github.com/fmz200/wool_scripts/blob/main/QuantumultX/rewrite/Function/BaiduCloud.conf)为例，讲讲怎么一步一步在quanX中配置。
+> ⏩ 话不多说，下面以本库中备份的墨鱼脚本[某度网盘倍速](https://github.com/emby999/wool_scripts/blob/main/QuantumultX/rewrite/Function/BaiduCloud.conf)为例，讲讲怎么一步一步在quanX中配置。
 > 先来看看脚本内容有什么：
 > ```
 > # > 百度云
-> https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/scripts/Crack/bdcloud.js
+> https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user url script-response-body https://raw.githubusercontent.com/emby999/wool_scripts/main/QuantumultX/scripts/Crack/bdcloud.js
 > 
 > hostname = pan.baidu.com
 > ```
 > 配置中去掉注释有两行有效内容：
 > ```
-> https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/scripts/Crack/bdcloud.js
+> https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user url script-response-body https://raw.githubusercontent.com/emby999/wool_scripts/main/QuantumultX/scripts/Crack/bdcloud.js
 > hostname = pan.baidu.com
 > ```
 > 第 2 行：hostname表示对哪一个域名进行MITM

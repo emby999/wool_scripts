@@ -1,15 +1,10 @@
-/**
- * @author fmz200
- * @function 电影猎手
- * @date 2024-10-11 20:16:13
- */
 
 let requestUrl = $request.url;
 let responseBody = $response.body;
 
 let obj = JSON.parse(responseBody);
 
-// ^https:\/\/app-v1\.ecoliving168\.com\/api\/v1\/movie\/index_recommend\? url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/dianyinglieshou.js
+// ^https:\/\/app-v1\.ecoliving168\.com\/api\/v1\/movie\/index_recommend\? url script-response-body https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/dianyinglieshou.js
 // 
 // hostname = app-v1.ecoliving168.com
 if (requestUrl.includes("/api/v1/movie/index_recommend?")) {

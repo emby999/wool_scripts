@@ -1,21 +1,3 @@
-/*
-@Name：PingMe 自动化签到+视频奖励
-@Author：怎么肥事 https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/PingMe.js
-@modify 奶思做了修改，理论支持 Qx,Loon,Surge,Egern,ShadowRocket,青龙
-@date 2026-04-17 14:00:00
-
-============QuanX============
-[rewrite_local]
-^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus url script-request-header https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js
-
-[task_local]
-30 8,20 * * * https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PingMe/PingMeSignin.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingMe.png, tag=PingMe签到, enabled=true
-
-[MITM]
-hostname = api.pingmeapp.net
-
-============其他工具自行转换============
-*/
 
 const $ = new Env('PingMe签到');
 const isNode = $.isNode();
@@ -122,7 +104,7 @@ async function startTasks() {
         } else {
             $.msg($.name + '🎉 任务完成', $.nodeNotifyMsg.join('\n'), '', {
                 'open-url': '',
-                'media-url': 'https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingMe.png'
+                'media-url': 'https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/PingMe.png'
             });
         }
         // $.done();
@@ -133,7 +115,7 @@ async function startTasks() {
         } else {
             $.msg($.name + '❌ 任务失败', $.nodeNotifyMsg.join('\n') + '\n' + (err.error || String(err)), '', {
                 'open-url': '',
-                'media-url': 'https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingMe.png'
+                'media-url': 'https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/PingMe.png'
             });
         }
         // $.done();

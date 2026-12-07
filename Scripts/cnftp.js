@@ -335,7 +335,6 @@ if (isIQY) {
             newItems.push(item);
           }
         } else if (["842", "2237", "5418"]?.includes(item?.moduleEntityId)) {
-          // 842会员首月特惠 2237横版购物tab 5418横版推广图片
           continue;
         } else {
           newItems.push(item);
@@ -352,7 +351,6 @@ if (isIQY) {
       let newItems = [];
       for (let item of obj.data) {
         if (item?.vclassId > 100033 && item?.vclassId !== 100160) {
-          // 100033热门 100043短剧 100160会员频道精选 100308短视频
           continue;
         } else {
           newItems.push(item);
@@ -458,7 +456,6 @@ if (isIQY) {
         // 8兴趣中心 抓娃娃
         // 8推荐功能 钱包 福袋 芒果公益
         if ([3, 5, 6, 8]?.includes(item?.moduleType)) {
-          // 推广模块
           continue;
         } else if (item?.moduleType === 2 && item?.title === "用户信息模块") {
           // 用户信息

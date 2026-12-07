@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 小红书去广告、净化、解除下载限制、画质增强等
- * @date 2026-06-05 16:00:00
- */
 
 const $ = new Env('小红书');
 const url = $request.url;
@@ -287,7 +282,6 @@ if (url.includes("/v6/homefeed")) {
       if (item?.model_type === "live_v2") {
         // 信息流-直播
       } else if (item?.hasOwnProperty("ads_info")) {
-        // 信息流-赞助
       } else if (item?.hasOwnProperty("card_icon")) {
         // 信息流-带货
       } else if (item?.note_attributes?.includes("goods")) {

@@ -2,13 +2,13 @@
 #!desc = 收录常用小程序的去广告，作者署名在插件内。
 #!openUrl = https://apps.apple.com/app/id414478124
 #!author = 可莉🅥[https://gitlab.com/lodepuly/vpn_tool/-/blob/master/README.md]
-#!raw-url = https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/WeChatMiniAds.plugin
+#!raw-url = https://github.com/emby999/wool_scripts/raw/main/Loon/plugin/WeChatMiniAds.plugin
 #!tag = 去广告
 #!system = 
 #!system_version = 
 #!loon_version = 3.2.1(749)
 #!homepage = https://gitlab.com/lodepuly/vpn_tool/-/blob/master/README.md
-#!icon = https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wechat.png
+#!icon = https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/wechat.png
 #!date = 2024-09-27 22:18:09
 
 [Rule]
@@ -39,7 +39,6 @@ DOMAIN, e.jparking.cn, REJECT
 # 招行首页横幅广告 @ArthasYZ
 ^https:\/\/mbmodule-openapi\.paas\.cmbchina\.com\/graphic\/v2\/module\/graphic reject
 
-# 丰巢 - 首页服务推广
 ^https:\/\/webchatapp\.fcbox\.com\/fcboxactivityweb\/api\/v2\/clientPage\/modulesAggregated\? reject-dict
 # 丰巢 - 首页丰巢直播
 ^https:\/\/webchatapp\.fcbox\.com\/fcboxactivityweb\/api\/v2\/clientPage\/getHomeLiveInfo$ reject-dict

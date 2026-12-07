@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function X(Twitter)网页版功能增强
- * @date 2026-06-01 23:30:00
- */
 
 const $ = new Env("X(Twitter)网页版功能增强");
 let req_url = $request.url;

@@ -29,7 +29,6 @@ try {
         }
     }
 
-    // 处理首页banner推广
     if (url.includes("/app/v1/home/getConfigInfo/?")) {
         console.log('去除首页banner推广');
         if (obj?.data?.dysmorphismPictureList) {

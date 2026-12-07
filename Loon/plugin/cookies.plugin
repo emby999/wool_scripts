@@ -1,12 +1,8 @@
 #!name=获取cookie&token合集
 #!desc=整合大部分获取cookie和token的配置Loon版，获取后禁用该配置
-#!author=奶思[https://github.com/fmz200]
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/others/cookie.png
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/cookies.plugin
-#!tg-channel=https://t.me/inaisi
-#!category=奶思的模块
-#!tag = fmz200
+#!homepage=https://github.com/emby999/wool_scripts
+#!icon=https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/others/cookie.png
+#!raw-url=https://github.com/emby999/wool_scripts/raw/main/Loon/plugin/cookies.plugin
 #!system = iOS, iPadOS
 #!system_version = 
 #!loon_version = 
@@ -126,11 +122,11 @@ http-request ^https?:\/\/api.weather\.com script-path=https://raw.githubusercont
 # >>>>>>>>>>>>>>> ✅ D ✅ <<<<<<<<<<<<<<
 # > 滴滴出行-滴滴果园 获取token
 # tips = ddgyToken: 必填，账号token，多账号换行或者@隔开，格式uid&token。uid不可随便填，主要是方便区分账号用
-http-request ^https?:\/\/game\.xiaojukeji\.com\/api\/game\/plant\/newWatering\? script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=滴滴果园获取token
+http-request ^https?:\/\/game\.xiaojukeji\.com\/api\/game\/plant\/newWatering\? script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=滴滴果园获取token
 
 # > 滴滴打车
 # tips = 微信小程序 -- 滴滴出行, 第一次注册登录后可能需要退出再进一次
-http-response ^https:\/\/epassport\.diditaxi\.com\.cn\/passport\/login\/v5\/signInByOpenid script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=滴滴打车
+http-response ^https:\/\/epassport\.diditaxi\.com\.cn\/passport\/login\/v5\/signInByOpenid script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=滴滴打车
 
 # > 抖音 抖抖果园
 # hostname = 
@@ -194,12 +190,12 @@ http-request ^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simple
 # > 京东
 # hostname = home.m.jd.com, un.m.jd.com, sec.m.jd.com
 # 浏览器登录京东，点击右下角我的页面获取
-http-request ^https:\/\/home\.m\.jd\.com\/myJd\/(newhome|home)\.action script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jd_cookie.js, timeout=60, tag=获取京东网页Cookie
-http-request ^https:\/\/my\.m\.jd\.com script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jd_cookie.js, timeout=60, tag=获取京东网页Cookie
+http-request ^https:\/\/home\.m\.jd\.com\/myJd\/(newhome|home)\.action script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/jingdong/jd_cookie.js, timeout=60, tag=获取京东网页Cookie
+http-request ^https:\/\/my\.m\.jd\.com script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/jingdong/jd_cookie.js, timeout=60, tag=获取京东网页Cookie
 # 打开京东APP-右上角齿轮设置-点击个人资料
-# http-request ^https:\/\/un\.m\.jd\.com\/cgi-bin\/app\/appjmp\? script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jd_cookie.js, tag=获取京东APP-Cookie
+# http-request ^https:\/\/un\.m\.jd\.com\/cgi-bin\/app\/appjmp\? script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/jingdong/jd_cookie.js, tag=获取京东APP-Cookie
 # 打开京东APP-右上角齿轮设置-点击个人资料-点击账号名
-# http-request ^https:\/\/sec\.m\.jd\.com\/todo\/modifyLoginName\? script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jd_cookie.js, tag=获取京东APP-Cookie
+# http-request ^https:\/\/sec\.m\.jd\.com\/todo\/modifyLoginName\? script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/jingdong/jd_cookie.js, tag=获取京东APP-Cookie
 
 # > 京东读书
 # hostname = 
@@ -227,7 +223,7 @@ http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=ht
 # >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
 # > 快手果园
 # hostname = 
-http-request ^https://ug-fission.kuaishou.com/rest/n/darwin/orchard/water/watering script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/kuaishou/ks_getCookie.js, timeout=60, tag=快手果园-获取cookie
+http-request ^https://ug-fission.kuaishou.com/rest/n/darwin/orchard/water/watering script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/kuaishou/ks_getCookie.js, timeout=60, tag=快手果园-获取cookie
 
 # > 快看漫画
 # hostname = 
@@ -246,9 +242,9 @@ http-request ^https?:\/\/luka\-graphql\.ling\.cn\/graphql\/mobile\?operation=Use
 # >>>>>>>>>>>>>>> ✅ M ✅ <<<<<<<<<<<<<<
 # > 美团
 # 进入“完善资料”，这一步可以获取到用户ID用于更新多账号信息
-http-response https://open.meituan.com/user/v1/info/auditting script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=美团token
+http-response https://open.meituan.com/user/v1/info/auditting script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=美团token
 # 旧版本
-http-request https://gaea.meituan.com/mapi/usercenter script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=美团旧版本token
+http-request https://gaea.meituan.com/mapi/usercenter script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=美团旧版本token
 
 # > 美团外卖
 # hostname = 
@@ -284,7 +280,7 @@ http-request ^https:\/\/ngabbs.com\/nuke.php\?? script-path=https://raw.githubus
 # >>>>>>>>>>>>>>> ✅ P ✅ <<<<<<<<<<<<<<
 # > 拼多多果园
 # hostname = 
-http-request https://m.pinduoduo.net/proxy/api/api/server/_stm script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/pinduoduo/pdd_getToken.js, timeout=60, tag=拼多多果园
+http-request https://m.pinduoduo.net/proxy/api/api/server/_stm script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/pinduoduo/pdd_getToken.js, timeout=60, tag=拼多多果园
 
 # > 朴朴签到cookie
 # hostname = 
@@ -316,7 +312,7 @@ http-request ^https://node\.kg\.qq\.com/webapp/proxy? script-path=https://raw.gi
 
 # > 奇瑞汽车App
 # hostname = mobile-consumer-sapp.chery.cn
-http-response ^https:\/\/mobile-consumer-sapp\.chery\.cn\/web\/user\/current\/details\? script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=奇瑞汽车App获取多账号token
+http-response ^https:\/\/mobile-consumer-sapp\.chery\.cn\/web\/user\/current\/details\? script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=奇瑞汽车App获取多账号token
 
 
 
@@ -330,12 +326,12 @@ http-response ^https:\/\/mobile-consumer-sapp\.chery\.cn\/web\/user\/current\/de
 # >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
 # > 什么值得买 (APP点击个人头像/个人资料获取)
 # hostname = 
-http-request ^https:\/\/user-api\.smzdm\.com\/users\/info script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=什么值得买
+http-request ^https:\/\/user-api\.smzdm\.com\/users\/info script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=什么值得买
 
 # > 顺丰速运
 # tips = 打开小程序或APP-我的-积分, 捉以下几种url之一,把整个url放到变量 sfsyUrl 里,多账号换行分割
-http-request ^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/weChat\/shareGiftReceiveRedirect script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=顺丰速运顺丰速运
-http-request ^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/app\/shareRedirect script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=顺丰速运
+http-request ^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/weChat\/shareGiftReceiveRedirect script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=顺丰速运顺丰速运
+http-request ^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/app\/shareRedirect script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=顺丰速运
 
 # > 水滴筹
 # hostname = 
@@ -392,7 +388,7 @@ http-request ^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list script-pa
 
 # > 微博 获取cookie
 # hostname = 
-http-request ^https:\/\/m?api\.weibo\.c(n|om)\/\d\/users\/show script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=微博-获取cookie
+http-request ^https:\/\/m?api\.weibo\.c(n|om)\/\d\/users\/show script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, timeout=60, tag=微博-获取cookie
 http-request ^https:\/\/api\.weibo\.cn\/\d\/users\/show script-path=https://raw.githubusercontent.com/FoKit/Scripts/main/scripts/weibo_sign.js, timeout=60, tag=微博-获取cookie
 http-request ^https:\/\/api\.weibo\.cn\/2\/logservice\/attach script-path=https://raw.githubusercontent.com/FoKit/Scripts/main/scripts/weibo_sign.js, timeout=60, tag=微博-获取cookie
 http-request https:\/\/weibo\.com\/p\/aj\/general\/button\?ajwvr=6&api=http:\/\/i\.huati\.weibo\.com\/aj\/super\/checkin script-path=https://raw.githubusercontent.com/lowking/Scripts/master/weibo/weiboSTCookie.js, timeout=60, tag=微博-获取cookie
@@ -434,7 +430,7 @@ http-request ^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* script-path=https
 
 # > 晓晓优选
 # hostname = xxyx-client-api.xiaoxiaoyouxuan.com
-http-response ^https:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/my script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=晓晓优选
+http-response ^https:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/my script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/cookie/get_cookie.js, requires-body=true, timeout=60, tag=晓晓优选
 
 
 

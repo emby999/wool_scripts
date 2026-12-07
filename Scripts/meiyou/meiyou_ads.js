@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 美柚app去广告&净化
- * @date 2026-04-08 14:20:00
- */
 
 const $ = new Env("美柚app去广告&净化");
 let req_url = $request.url;

@@ -1,11 +1,3 @@
-/**
- @author fmz200
- @function 监控TF是否可加入，支持大部分代理工具包括 QX，Loon，Surge，Egern，Stash，ShadowRocket，青龙
- @date 2026-10-29 20:20:00
-
- 定时任务
- 30 * * * * ? https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/TestFlight/AutoMonitorTF.js
-*/
 
 const $ = new Env('监控TestFlight是否可加入');
 const isNode = $.isNode();
@@ -111,7 +103,7 @@ function autoPost(appId, appName, appIdInfo) {
             const subMsg = appName || appId;
             await sendMsg(`[${subMsg}]可加入,点击此通知可直接跳转加入`, {
               "open-url": url,
-              "media-url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TestFlight_01.png"
+              "media-url": "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/TestFlight_01.png"
             });
           }
           resolve();

@@ -5,7 +5,7 @@
 
 [rewrite_local]
 # 百度文库☆解锁VIP文档阅读权限（2022-10-17）
-^https:\/\/appwk\.baidu\.com\/naapi\/user\/getinfo url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidu/baiduLib.js
+^https:\/\/appwk\.baidu\.com\/naapi\/user\/getinfo url script-response-body https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/baidu/baiduLib.js
 
 [mitm]
 hostname=appwk.baidu.com

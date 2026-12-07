@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 获取应用的cookie或token通用脚本
- * @date 2026-04-17 14:00:00
- */
 
 ////////////////////////////////
 const $ = new API("获取Cookie或Token通用脚本");
@@ -25,11 +20,6 @@ console.log("遍历头部对象并打印每个字段和值结束🍓");
 
 try {
 
-  /**
-   * 大蓝树
-   * 打开签到页面获取cookie
-   * @keyword fmz200_dalanshu_authorization
-   */
   if (req_url.includes("/api/v1/me/checkin/status")) {
     const authorization = req_headers["authorization"] || req_headers["Authorization"];
     if (authorization) {
@@ -45,11 +35,6 @@ try {
     }
   }
   
-  /**
-   * 奇瑞汽车App
-   * 手机APP进入"我的"页面，即可获取cookie
-   * @keyword fmz200_chery_account
-   */
   if (req_url.includes("/web/user/current/details?")) {
     // 使用正则表达式匹配
     const regex = /access_token=([^&]*)/;
@@ -76,12 +61,6 @@ try {
     }
   }  
   
-  /**
-   * 什么值得买
-   * 手机APP进入我的页面查看个人资料，即可获取cookie
-   * @keyword SMZDM_COOKIE
-   * @keyword fmz200_smzdm_cookie
-   */
   if (req_url.includes("/user-api.smzdm.com/users/info")) {
     const cookie = req_headers['Cookie'] || req_headers['cookie'];
     // 使用正则表达式匹配smzdm_id=数字 的模式
@@ -104,13 +83,6 @@ try {
     console.log('什么值得买 获取到的ck为：' + cookie);
   }
 
-  /**
-   * 拼多多果园
-   * 小程序或APP进果园逛一圈+浇水，在请求头request-header中搜索PDDAccessToken, 多账号用@隔开：tk1@tk2
-   * Cookie: pdd_vds=xxx; ETag=dKJLmoeS; PDDAccessToken=12HUHDUW; install_token=118E4FCA;
-   * @keyword ddgyck
-   * @keyword fmz200_pdd_token
-   */
   if (req_url.includes("/proxy/api/api/server/_stm")) {
     const cookieValue = req_headers["Cookie"] || req_headers["cookie"];
     const token = cookieValue.match(/PDDAccessToken=.+?/);
@@ -122,12 +94,6 @@ try {
     }
   }
 
-  /**
-   * 美团获取token
-   * 点击“我的”-“个人头像”-"完善资料"，在请求头request-header中搜索token
-   * @keyword meituanCookie
-   * @keyword fmz200_meituan_cookie
-   */
   if (req_url.includes("/user/v1/info/auditting") || req_url.includes("/mapi/usercenter")) {
     console.log('美团获取token 开始');
     const token = req_headers['token'] || req_headers['Token'];
@@ -157,12 +123,6 @@ try {
     }
   }
 
-  /**
-   * 微博获取cookie
-   * 打开APP不定时获取
-   * https://api.weibo.cn/2/users/show
-   * @keyword fmz200_weibo_token
-   */
   if (req_url.includes("/users/show")) {
     console.log('微博获取cookie 开始');
     console.log('获取到的内容为：' + req_url);
@@ -189,12 +149,6 @@ try {
     }
   }
 
-  /**
-   * 顺丰速运
-   * 打开小程序或APP-我的-积分, 捉以下几种url之一,把整个url放到变量 sfsyUrl 里,多账号换行分割
-   * @keyword sfsyBee
-   * @keyword fmz200_sf_bee
-   */
   if (req_url.includes("/mcs-mimp/share/weChat/shareGiftReceiveRedirect") || req_url.includes("/mcs-mimp/share/app/shareRedirect")) {
     console.log('顺丰速运 开始');
     $.write(req_url, '#sfsyBee');
@@ -203,12 +157,6 @@ try {
     console.log('顺丰速运 获取到的内容为：' + req_url);
   }
 
-  /**
-   * 滴滴获取token
-   *
-   * @keyword ddgyToken 多账号换行或者@隔开，格式uid&token。uid不可随便填，根据uid更新数据
-   * @keyword fmz200_didi_fruit 多账号换行或者@隔开，格式uid&token。uid不可随便填，根据uid更新数据
-   */
   if (req_url.includes("/api/game/plant/newWatering")) {
     console.log('滴滴果园token 开始');
     let data = JSON.parse(req_body);
@@ -228,11 +176,6 @@ try {
     console.log('滴滴果园token 获取到的内容为：' + string_data);
   }
 
-  /**
-   * 滴滴打车
-   *
-   * @keyword fmz200_didi_ticket 多账号换行或者@隔开，格式uid&token。uid不可随便填，根据uid更新数据
-   */
   if (req_url.includes("/login/v5/signInByOpenid")) {
     console.log('滴滴打车 开始');
     let data = JSON.parse(rsp_body);
@@ -251,12 +194,6 @@ try {
     console.log('滴滴打车 获取到的内容为：' + string_data);
   }
 
-  /**
-   * 晓晓优选 获取cookie
-   *
-   * @url https://xxyx-client-api.xiaoxiaoyouxuan.com/my
-   * @keyword fmz200_xxyx_token 打开APP点击“我的”页面获取
-   */
   if (req_url.includes("xxyx-client-api.xiaoxiaoyouxuan.com/my")) {
     console.log('晓晓优选 开始');
     const token = req_headers['xx-token'];

@@ -22,7 +22,7 @@
         },
         {
           "__typename": "TagPinnedTimeline",
-          "description": "Business \u0026 Finance, Economy, Markets, Investing, Corporate",
+          "description": "Business & Finance, Economy, Markets, Investing, Corporate",
           "icon_name": "topic_business",
           "name": "商业与金融",
           "scribe": "1925949659857530880",

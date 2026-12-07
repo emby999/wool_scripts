@@ -1,25 +1,25 @@
 {
-  "id": "fmz200.sub",
-  "name": "fmz200のBoxJS订阅",
-  "author": "@fmz200",
+  "id": ".sub",
+  "name": "のBoxJS订阅",
+  "author": "@",
   "icon": "https://avatars.githubusercontent.com/u/57740735?s=60&v=4",
-  "repo": "https://github.com/fmz200/wool_scripts",
+  "repo": "https://github.com/emby999/wool_scripts",
   "desc": "订阅大多都支持多账号，协定数据格式如下：有主键的用JSON，没有主键的拼接用#分割用@。\n例如{\"uid1\": \"token1\", \"uid2\": \"token2\",\"uid3\": \"token3\"}和uid1#token1@uid2#token2@uid3#token3",
-  "raw": "https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/boxjs/fmz200_boxjs.json",
+  "raw": "https://raw.githubusercontent.com/emby999/wool_scripts/refs/heads/main/boxjs/_boxjs.json",
   "date": "更新日期：2026-07-24 10:30:00",
   "apps": [
     {
-      "id": "fmz200_xiaohongshu",
+      "id": "_xiaohongshu",
       "name": "小红书功能增强",
       "keys": [
-        "fmz200.xiaohongshu.imageQuality"
+        ".xiaohongshu.imageQuality"
       ],
       "descs_html": [
         "可选图片质量，保存无水印图片和视频"
       ],
       "settings": [
         {
-          "id": "fmz200.xiaohongshu.imageQuality",
+          "id": ".xiaohongshu.imageQuality",
           "name": "小红书无水印图片保存质量",
           "val": "highPixels",
           "type": "selects",
@@ -45,14 +45,14 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/xiaohongshu.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/xiaohongshu.png"
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts"
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts"
     },
     {
-      "id": "fmz200_aliyun",
+      "id": "_aliyun",
       "name": "阿里云盘cookie",
       "keys": [
         "aliyun_data"
@@ -72,24 +72,24 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AliYunDrive.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AliYunDrive.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/AliYunDrive.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/AliYunDrive.png"
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts"
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts"
     },
     {
-      "id": "fmz200_dalanshu_authorization",
+      "id": "_dalanshu_authorization",
       "name": "大蓝树每日签到",
       "keys": [
-        "fmz200_dalanshu_authorization"
+        "_dalanshu_authorization"
       ],
       "descs_html": [
         "填写签到authorization"
       ],
       "settings": [
         {
-          "id": "fmz200_dalanshu_authorization",
+          "id": "_dalanshu_authorization",
           "name": "签到authorization",
           "val": "",
           "type": "textarea",
@@ -99,18 +99,18 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/dalanshu.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/dalanshu.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/dalanshu.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/dalanshu.png"
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts"
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts"
     },
     {
-      "id": "fmz200_smzdm",
+      "id": "_smzdm",
       "name": "什么值得买cookie",
       "keys": [
         "SMZDM_COOKIE",
-        "fmz200_smzdm_cookie"
+        "_smzdm_cookie"
       ],
       "descs_html": [
         "填写cookie，有两种不同的存储方式"
@@ -126,7 +126,7 @@
           "desc": ""
         },
         {
-          "id": "fmz200_smzdm_cookie",
+          "id": "_smzdm_cookie",
           "name": "什么值得买cookie，多账号使用JSON存储",
           "val": "",
           "type": "textarea",
@@ -136,14 +136,14 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/smzdm.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/smzdm.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/smzdm.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/smzdm.png"
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts"
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts"
     },
     {
-      "id": "fmz200_oil_price",
+      "id": "_oil_price",
       "name": "今日油价",
       "keys": [
         "oil_price_region"
@@ -163,18 +163,18 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/oil.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/oil.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/oil.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/oil.png"
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts"
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts"
     },
     {
-      "id": "fmz200_didi_fruit",
+      "id": "_didi_fruit",
       "name": "滴滴橙心果园",
       "keys": [
         "ddgyToken",
-        "fmz200_didi_fruit"
+        "_didi_fruit"
       ],
       "descs_html": [
         "多账号换行或者@隔开，格式uid&token。uid不可随便填，会根据uid更新数据"
@@ -190,7 +190,7 @@
           "desc": "token"
         },
         {
-          "id": "fmz200_didi_fruit",
+          "id": "_didi_fruit",
           "name": "token",
           "val": "",
           "type": "textarea",
@@ -200,11 +200,11 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/didi.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/didi.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/didi.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/didi.png"
       ],
       "author": "@passerby-b",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "repo": "https://github.com/emby999/wool_scripts",
       "script": "https://raw.githubusercontent.com/passerby-b/didi_fruit/main/dd_fruit.js"
     },
     {
@@ -236,7 +236,7 @@
       "script": "https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.js"
     },
     {
-      "id": "fmz200_ks_fruit",
+      "id": "_ks_fruit",
       "name": "快手果园",
       "keys": [
         "kscookies"
@@ -256,19 +256,19 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/kuaishou.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/kuaishou.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/kuaishou.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/kuaishou.png"
       ],
       "author": "@passerby-b",
-      "repo": "https://github.com/fmz200/wool_scripts",
-      "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/kuaishou/ks_fruit.js"
+      "repo": "https://github.com/emby999/wool_scripts",
+      "script": "https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/kuaishou/ks_fruit.js"
     },
     {
-      "id": "fmz200_pdd_fruit",
+      "id": "_pdd_fruit",
       "name": "拼多多果园token",
       "keys": [
         "ddgyck",
-        "fmz200_pdd_token"
+        "_pdd_token"
       ],
       "descs_html": [
         "(正在计划多账号支持)小程序或APP 进果园一圈（批量浇水），在请求头中搜索AccessToken"
@@ -284,7 +284,7 @@
           "desc": "多个账号用@分割：tk1@tk2"
         },
         {
-          "id": "fmz200_pdd_token",
+          "id": "_pdd_token",
           "name": "拼多多果园token",
           "val": "",
           "type": "textarea",
@@ -293,20 +293,20 @@
           "desc": "多个账号用@分割：tk1@tk2"
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
-      "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/pinduoduo/pdd_guoyuan.js",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
+      "script": "https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/pinduoduo/pdd_guoyuan.js",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/pinduoduo.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/pinduoduo.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/pinduoduo.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/pinduoduo.png"
       ]
     },
     {
-      "id": "fmz200_mt_token",
+      "id": "_mt_token",
       "name": "美团token",
       "keys": [
         "meituanCookie",
-        "fmz200_meituan_cookie"
+        "_meituan_cookie"
       ],
       "descs_html": [
         "打开美团查看个人资料，在请求头中搜索token\n如果要获取多账号更新，点击完善资料进入页面获取[不需要真编辑]"
@@ -322,7 +322,7 @@
           "rows": 8
         },
         {
-          "id": "fmz200_meituan_cookie",
+          "id": "_meituan_cookie",
           "name": "美团token-json格式",
           "val": "",
           "desc": "多账号用JSON格式存储",
@@ -331,18 +331,18 @@
           "rows": 8
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/meituan.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/meituan.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/meituan.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/meituan.png"
       ]
     },
     {
-      "id": "fmz200_xxyx_token",
+      "id": "_xxyx_token",
       "name": "晓晓优选token",
       "keys": [
-        "fmz200_xxyx_token",
+        "_xxyx_token",
         "xxyx_data"
       ],
       "descs_html": [
@@ -350,7 +350,7 @@
       ],
       "settings": [
         {
-          "id": "fmz200_xxyx_token",
+          "id": "_xxyx_token",
           "name": "",
           "val": "",
           "desc": "",
@@ -368,21 +368,21 @@
           "rows": 8
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "scripts": [
         {
           "name": "晓晓优选每日任务",
-          "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/Scripts/xxyx/xxyx_signin.js"
+          "script": "https://raw.githubusercontent.com/emby999/wool_scripts/Scripts/xxyx/xxyx_signin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xxyx_01.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xxyx_01.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/xxyx_01.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/xxyx_01.png"
       ]
     },
     {
-      "id": "fmz200_wmbwc_data",
+      "id": "_wmbwc_data",
       "name": "歪麦霸王餐签到",
       "keys": [
         "wmbwc_data"
@@ -402,7 +402,7 @@
         }
       ],
       "author": "@Sliverkiss",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "repo": "https://github.com/emby999/wool_scripts",
       "scripts": [
         {
           "name": "歪麦霸王餐每日任务",
@@ -410,22 +410,22 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wmbwc.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wmbwc.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/wmbwc.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/wmbwc.png"
       ]
     },
     {
-      "id": "fmz200_chery_account",
+      "id": "_chery_account",
       "name": "奇瑞汽车App签到",
       "keys": [
-        "fmz200_chery_account"
+        "_chery_account"
       ],
       "descs_html": [
         "打开APP点击“我的”页面获取，可到代理工具脚本日志中查看token"
       ],
       "settings": [
         {
-          "id": "fmz200_chery_account",
+          "id": "_chery_account",
           "name": "",
           "val": "",
           "desc": "",
@@ -434,20 +434,21 @@
           "rows": 8
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "scripts": [
         {
           "name": "奇瑞汽车App签到",
-          "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/chery/cheryAppSignin.js"
+          "script": "https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/chery/cheryAppSignin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/chery.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/chery.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/chery.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/chery.png"
       ]
-    },{
-      "id": "fmz200_PingMe",
+    },
+    {
+      "id": "_PingMe",
       "name": "PingMe每日签到",
       "keys": [
         "pingme_capture_v3"
@@ -466,21 +467,21 @@
           "rows": 8
         }
       ],
-      "author": "@ZenmoFeiShi, @fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@ZenmoFeiShi, @",
+      "repo": "https://github.com/emby999/wool_scripts",
       "scripts": [
         {
           "name": "PingMe每日签到",
-          "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PingMe/PingMeSignin.js"
+          "script": "https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/PingMe/PingMeSignin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingMe.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingMe.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/PingMe.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/PingMe.png"
       ]
     },
     {
-      "id": "fmz200_airport_notice",
+      "id": "_airport_notice",
       "name": "获取机场公告",
       "keys": [
         "url_airport",
@@ -519,32 +520,32 @@
           "rows": 1
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/airport/airport.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/airport/airport.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/airport/airport.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/airport/airport.png"
       ],
-      "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/scripts/airport_fetch_notice.js"
+      "script": "https://raw.githubusercontent.com/emby999/wool_scripts/main/QuantumultX/scripts/airport_fetch_notice.js"
     },
     {
-      "id": "fmz200_testflight",
+      "id": "_testflight",
       "name": "TF自动加入",
       "keys": [
-        "fmz200_TF_notify",
-        "fmz200_TF_APP_ID",
-        "fmz200_TF_header"
+        "_TF_notify",
+        "_TF_APP_ID",
+        "_TF_header"
       ],
       "settings": [
         {
-          "id": "fmz200_TF_notify",
+          "id": "_TF_notify",
           "name": "获取令牌成功通知",
           "val": true,
           "type": "boolean",
           "desc": ""
         },
         {
-          "id": "fmz200_TF_APP_ID",
+          "id": "_TF_APP_ID",
           "name": "要加入的TF App",
           "val": "",
           "type": "textarea",
@@ -553,7 +554,7 @@
           "desc": "以英文逗号分隔多个key"
         },
         {
-          "id": "fmz200_TF_header",
+          "id": "_TF_header",
           "name": "TF账号令牌",
           "val": "",
           "type": "textarea",
@@ -562,11 +563,11 @@
           "desc": "json格式存储，理论支持多账号"
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/TestFlight/AutoJoinTF.js",
+      "author": "@",
+      "repo": "https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/TestFlight/AutoJoinTF.js",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TestFlight_03.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TestFlight_03.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/TestFlight_03.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/TestFlight_03.png"
       ]
     },
     {
@@ -598,19 +599,19 @@
       "author": "@NobyDa",
       "repo": "https://github.com/NobyDa/Script/blob/master/TestFlight/TestFlightAccount.js",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TestFlight_01.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TestFlight_01.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/TestFlight_01.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/TestFlight_01.png"
       ]
     },
     {
-      "id": "fmz200_macat_signin",
+      "id": "_macat_signin",
       "name": "macat.vip网站签到",
       "keys": [
-        "fmz200.macat_loginBody"
+        ".macat_loginBody"
       ],
       "settings": [
         {
-          "id": "fmz200.macat_loginBody",
+          "id": ".macat_loginBody",
           "name": "登录网站的body",
           "val": "",
           "desc": "",
@@ -619,15 +620,15 @@
           "rows": 2
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Macat.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Macat.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/Macat.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/Macat.png"
       ]
     },
     {
-      "id": "fmz200_CCB_life",
+      "id": "_CCB_life",
       "name": "建行生活签到",
       "keys": [
         "JHSH_BODY",
@@ -680,8 +681,8 @@
           "type": "text"
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "scripts": [
         {
           "name": "建行生活签到",
@@ -689,14 +690,14 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ccbLife.jpg",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ccbLife.jpg"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/ccbLife.jpg",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/ccbLife.jpg"
       ]
     },
     {
-      "id": "fmz200_douyuYubaSign",
+      "id": "_douyuYubaSign",
       "name": "斗鱼鱼吧签到",
-      "desc_html": "⚠️使用说明</br>详情【<a href='https://github.com/fmz200/wool_scripts/raw/main/Scripts/douyu/yubaSign.js'><font class='red--text'>点我查看</font></a>】",
+      "desc_html": "⚠️使用说明</br>详情【<a href='https://github.com/emby999/wool_scripts/raw/main/Scripts/douyu/yubaSign.js'><font class='red--text'>点我查看</font></a>】",
       "keys": [
         "CookieDY",
         "GroupDY"
@@ -728,7 +729,7 @@
           "name": "Telegram通知地址",
           "val": "",
           "type": "text",
-          "desc": "Tg的通知地址，如：https://api.telegram.org/bot-token/sendMessage?chat_id=-100140&parse_mode=Markdown&text="
+          "desc": "Tg的通知地址，如：https://api..org/bot-token/sendMessage?chat_id=-100140&parse_mode=Markdown&text="
         },
         {
           "id": "CookieDY",
@@ -749,26 +750,26 @@
           "rows": 4
         }
       ],
-      "author": "@demo2099, @lowking, @fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
-      "script": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/douyu/yubaSign.js",
+      "author": "@demo2099, @lowking, @",
+      "repo": "https://github.com/emby999/wool_scripts",
+      "script": "https://github.com/emby999/wool_scripts/raw/main/Scripts/douyu/yubaSign.js",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/douyu.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/douyu.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/douyu.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/douyu.png"
       ]
     },
     {
-      "id": "fmz200_weibo_token",
+      "id": "_weibo_token",
       "name": "微博每日签到token",
       "keys": [
-        "fmz200_weibo_token"
+        "_weibo_token"
       ],
       "descs_html": [
         "打开微博会随缘获取，暂时不知道触发条件"
       ],
       "settings": [
         {
-          "id": "fmz200_weibo_token",
+          "id": "_weibo_token",
           "name": "",
           "val": "",
           "desc": "",
@@ -777,28 +778,28 @@
           "rows": 8
         }
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts",
       "scripts": [
         {
           "name": "微博每日签到",
-          "script": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_signin.js"
+          "script": "https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/weibo/weibo_signin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/Weibo-00.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/Weibo-00.png"
       ]
     },
     {
-      "id": "fmz200_weibo_talk",
+      "id": "_weibo_talk",
       "name": "微博超话签到",
       "desc_html": "⚠️使用说明</br>详情【<a href='https://github.com/toulanboy/scripts/blob/master/weibo/weibotalk.js'><font class='red--text'>点我查看</font></a>】",
       "keys": [
         "wb_delete_cookie",
         "wb_msg_max_num",
         "wb_request_time",
-        "fmz200_weibotalk_token"
+        "_weibotalk_token"
       ],
       "settings": [
         {
@@ -823,7 +824,7 @@
           "desc": "【签到间隔，单位ms】，若超话过多，建议填1000ms以上。"
         },
         {
-          "id": "fmz200_weibotalk_token",
+          "id": "_weibotalk_token",
           "name": "多账号token",
           "val": "",
           "type": "textarea",
@@ -831,16 +832,16 @@
           "rows": 4
         }
       ],
-      "author": "@toulanboy, @fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts",
+      "author": "@toulanboy, @",
+      "repo": "https://github.com/emby999/wool_scripts",
       "script": "https://github.com/toulanboy/scripts/raw/master/weibo/weibotalk.js",
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/WeiboTalk.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/WeiboTalk.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/WeiboTalk.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/WeiboTalk.png"
       ]
     },
     {
-      "id": "fmz200_X_pinned_timelines",
+      "id": "_X_pinned_timelines",
       "name": "X(Twitter)顶部标签页",
       "keys": [
         "X_web_pinned_timelines"
@@ -856,87 +857,303 @@
           "desc": "勾选需要在X网页版顶部显示的标签页",
           "type": "checkboxes",
           "items": [
-            { "key": "1925952771733262336", "label": "政治" },
-            { "key": "1925952876284727296", "label": "股票" },
-            { "key": "1925949659857530880", "label": "商业" },
-            { "key": "1925949744683114496", "label": "科学" },
-            { "key": "1925953013547450368", "label": "AI" },
-            { "key": "1925949693290295298", "label": "加密" },
-            { "key": "1925949634972626944", "label": "新闻" },
-            { "key": "1925952988486447104", "label": "金融" },
-            { "key": "1925953040130953216", "label": "软件" },
-            { "key": "1925949452197478400", "label": "体育" },
-            { "key": "1925949722688126976", "label": "科技" },
-            { "key": "1925949898106540032", "label": "艺术" },
-            { "key": "1925949788068909057", "label": "电影与电视" },
-            { "key": "1925949766673797120", "label": "游戏" },
-            { "key": "1925950554133446656", "label": "美式橄榄球" },
-            { "key": "1925949503837798401", "label": "动漫" },
-            { "key": "1925949812844769280", "label": "旅行" },
-            { "key": "1925949835649126400", "label": "美食" },
-            { "key": "1925950576740675584", "label": "棒球" },
-            { "key": "1925950530842464256", "label": "篮球" },
-            { "key": "1925950199861538818", "label": "美妆" },
-            { "key": "1925950713982537888", "label": "拳击" },
-            { "key": "1925950498420469760", "label": "足球" },
-            { "key": "1925950361245786112", "label": "职业" },
-            { "key": "1925950007624028160", "label": "汽车" },
-            { "key": "1925950249245282304", "label": "宠物" },
-            { "key": "1925949555071176704", "label": "名人" },
-            { "key": "1925949604224196608", "label": "音乐" },
-            { "key": "1925952353485602816", "label": "乡村音乐" },
-            { "key": "1925950383899267072", "label": "舞蹈" },
-            { "key": "1925950276835454977", "label": "恋爱" },
-            { "key": "1925954681496322048", "label": "设计" },
-            { "key": "1925950405709631490", "label": "教育" },
-            { "key": "1925952257893257217", "label": "电音" },
-            { "key": "1925952916411564032", "label": "创业公司" },
-            { "key": "1925950783448576000", "label": "电子竞技" },
-            { "key": "1925954059338493952", "label": "家庭" },
-            { "key": "1925949932181082112", "label": "时尚" },
-            { "key": "1925952179791151105", "label": "流行音乐" },
-            { "key": "1925950690574180352", "label": "高尔夫" },
-            { "key": "1925952056088530944", "label": "韩流音乐" },
-            { "key": "1925949876694556672", "label": "表情包" },
-            { "key": "1925949856834588672", "label": "健康" },
-            { "key": "1925950600140718080", "label": "摔跤" },
-            { "key": "1943810034309246976", "label": "赛车" },
-            { "key": "1925950100397793280", "label": "摩托车" },
-            { "key": "1925950228047216640", "label": "自然" },
-            { "key": "1925950813043662848", "label": "曲棍球" },
-            { "key": "1943811470724153345", "label": "奥运会" },
-            { "key": "1925954143472017408", "label": "摄影" },
-            { "key": "1925950433807175680", "label": "播客" },
-            { "key": "1925952947197784064", "label": "房地产" },
-            { "key": "1925953169307189248", "label": "机器人" },
-            { "key": "1925952228818354177", "label": "摇滚" },
-            { "key": "1925950895595876352", "label": "橄榄球" },
-            { "key": "1925949979966701568", "label": "购物" },
-            { "key": "1925950954962096130", "label": "冰雪运动" },
-            { "key": "1925953141452718081", "label": "太空" },
-            { "key": "1925950625835008001", "label": "网球" },
-            { "key": "1925950341452845057", "label": "家居园艺" },
-            { "key": "1925950653035151360", "label": "板球" },
-            { "key": "1925950746756800513", "label": "F1" },
-            { "key": "1925950926910582786", "label": "骑行" },
-            { "key": "1925952123960709120", "label": "J-Pop" },
-            { "key": "1925952145615974400", "label": "音乐会" },
-            { "key": "1925952203962896384", "label": "嘻哈" },
-            { "key": "1925952300213768192", "label": "爵士乐" },
-            { "key": "1925952744239620096", "label": "犯罪" },
-            { "key": "1925952820714332161", "label": "选举" },
-            { "key": "1925953107038519296", "label": "生物技术" },
-            { "key": "1925953421338726400", "label": "心理健康" },
-            { "key": "1925954197326831616", "label": "数字艺术" }
+            {
+              "key": "1925952771733262336",
+              "label": "政治"
+            },
+            {
+              "key": "1925952876284727296",
+              "label": "股票"
+            },
+            {
+              "key": "1925949659857530880",
+              "label": "商业"
+            },
+            {
+              "key": "1925949744683114496",
+              "label": "科学"
+            },
+            {
+              "key": "1925953013547450368",
+              "label": "AI"
+            },
+            {
+              "key": "1925949693290295298",
+              "label": "加密"
+            },
+            {
+              "key": "1925949634972626944",
+              "label": "新闻"
+            },
+            {
+              "key": "1925952988486447104",
+              "label": "金融"
+            },
+            {
+              "key": "1925953040130953216",
+              "label": "软件"
+            },
+            {
+              "key": "1925949452197478400",
+              "label": "体育"
+            },
+            {
+              "key": "1925949722688126976",
+              "label": "科技"
+            },
+            {
+              "key": "1925949898106540032",
+              "label": "艺术"
+            },
+            {
+              "key": "1925949788068909057",
+              "label": "电影与电视"
+            },
+            {
+              "key": "1925949766673797120",
+              "label": "游戏"
+            },
+            {
+              "key": "1925950554133446656",
+              "label": "美式橄榄球"
+            },
+            {
+              "key": "1925949503837798401",
+              "label": "动漫"
+            },
+            {
+              "key": "1925949812844769280",
+              "label": "旅行"
+            },
+            {
+              "key": "1925949835649126400",
+              "label": "美食"
+            },
+            {
+              "key": "1925950576740675584",
+              "label": "棒球"
+            },
+            {
+              "key": "1925950530842464256",
+              "label": "篮球"
+            },
+            {
+              "key": "1925950199861538818",
+              "label": "美妆"
+            },
+            {
+              "key": "1925950713982537888",
+              "label": "拳击"
+            },
+            {
+              "key": "1925950498420469760",
+              "label": "足球"
+            },
+            {
+              "key": "1925950361245786112",
+              "label": "职业"
+            },
+            {
+              "key": "1925950007624028160",
+              "label": "汽车"
+            },
+            {
+              "key": "1925950249245282304",
+              "label": "宠物"
+            },
+            {
+              "key": "1925949555071176704",
+              "label": "名人"
+            },
+            {
+              "key": "1925949604224196608",
+              "label": "音乐"
+            },
+            {
+              "key": "1925952353485602816",
+              "label": "乡村音乐"
+            },
+            {
+              "key": "1925950383899267072",
+              "label": "舞蹈"
+            },
+            {
+              "key": "1925950276835454977",
+              "label": "恋爱"
+            },
+            {
+              "key": "1925954681496322048",
+              "label": "设计"
+            },
+            {
+              "key": "1925950405709631490",
+              "label": "教育"
+            },
+            {
+              "key": "1925952257893257217",
+              "label": "电音"
+            },
+            {
+              "key": "1925952916411564032",
+              "label": "创业公司"
+            },
+            {
+              "key": "1925950783448576000",
+              "label": "电子竞技"
+            },
+            {
+              "key": "1925954059338493952",
+              "label": "家庭"
+            },
+            {
+              "key": "1925949932181082112",
+              "label": "时尚"
+            },
+            {
+              "key": "1925952179791151105",
+              "label": "流行音乐"
+            },
+            {
+              "key": "1925950690574180352",
+              "label": "高尔夫"
+            },
+            {
+              "key": "1925952056088530944",
+              "label": "韩流音乐"
+            },
+            {
+              "key": "1925949876694556672",
+              "label": "表情包"
+            },
+            {
+              "key": "1925949856834588672",
+              "label": "健康"
+            },
+            {
+              "key": "1925950600140718080",
+              "label": "摔跤"
+            },
+            {
+              "key": "1943810034309246976",
+              "label": "赛车"
+            },
+            {
+              "key": "1925950100397793280",
+              "label": "摩托车"
+            },
+            {
+              "key": "1925950228047216640",
+              "label": "自然"
+            },
+            {
+              "key": "1925950813043662848",
+              "label": "曲棍球"
+            },
+            {
+              "key": "1943811470724153345",
+              "label": "奥运会"
+            },
+            {
+              "key": "1925954143472017408",
+              "label": "摄影"
+            },
+            {
+              "key": "1925950433807175680",
+              "label": "播客"
+            },
+            {
+              "key": "1925952947197784064",
+              "label": "房地产"
+            },
+            {
+              "key": "1925953169307189248",
+              "label": "机器人"
+            },
+            {
+              "key": "1925952228818354177",
+              "label": "摇滚"
+            },
+            {
+              "key": "1925950895595876352",
+              "label": "橄榄球"
+            },
+            {
+              "key": "1925949979966701568",
+              "label": "购物"
+            },
+            {
+              "key": "1925950954962096130",
+              "label": "冰雪运动"
+            },
+            {
+              "key": "1925953141452718081",
+              "label": "太空"
+            },
+            {
+              "key": "1925950625835008001",
+              "label": "网球"
+            },
+            {
+              "key": "1925950341452845057",
+              "label": "家居园艺"
+            },
+            {
+              "key": "1925950653035151360",
+              "label": "板球"
+            },
+            {
+              "key": "1925950746756800513",
+              "label": "F1"
+            },
+            {
+              "key": "1925950926910582786",
+              "label": "骑行"
+            },
+            {
+              "key": "1925952123960709120",
+              "label": "J-Pop"
+            },
+            {
+              "key": "1925952145615974400",
+              "label": "音乐会"
+            },
+            {
+              "key": "1925952203962896384",
+              "label": "嘻哈"
+            },
+            {
+              "key": "1925952300213768192",
+              "label": "爵士乐"
+            },
+            {
+              "key": "1925952744239620096",
+              "label": "犯罪"
+            },
+            {
+              "key": "1925952820714332161",
+              "label": "选举"
+            },
+            {
+              "key": "1925953107038519296",
+              "label": "生物技术"
+            },
+            {
+              "key": "1925953421338726400",
+              "label": "心理健康"
+            },
+            {
+              "key": "1925954197326831616",
+              "label": "数字艺术"
+            }
           ]
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png",
-        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png"
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/X.png",
+        "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/X.png"
       ],
-      "author": "@fmz200",
-      "repo": "https://github.com/fmz200/wool_scripts"
+      "author": "@",
+      "repo": "https://github.com/emby999/wool_scripts"
     }
   ]
 }

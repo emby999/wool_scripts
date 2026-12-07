@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 拍拍严选夺宝岛历史价格
- * @date 2025-07-06 10:30:00
- */
 
 const $ = new Env('拍拍严选');
 
@@ -36,7 +31,7 @@ if (url.includes("functionId=dbd.auction.detail.history")) {
   resp_data.result.data.unshift(newItem);
   $.setdata(JSON.stringify(resp_data.result.data), "fmz200.paipai.detail.history");
   console.log("处理夺宝岛历史获拍价完成");
-  // $.msg($.name, '夺宝岛历史获拍价格如下', msg, {'open-url': '', 'media-url': "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/paipai.png"});
+  // $.msg($.name, '夺宝岛历史获拍价格如下', msg, {'open-url': '', 'media-url': "https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/paipai.png"});
 }
 
 // 查询历史获拍人的出价
@@ -66,7 +61,7 @@ if (url.includes("functionId=paipai.auction.bidrecords")) {
         endTime: null,
         created: item.endTime,
         modified: null,
-        userImage: 'https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/paipai.png',
+        userImage: 'https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/apps/paipai.png',
         currentPrice: null,
         newPrice: null,
         entryId: null,

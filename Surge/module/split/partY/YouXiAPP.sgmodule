@@ -1,10 +1,7 @@
 #!name=悠洗APP
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
-#!author=奶思
-#!category=奶思的模块
-#!homepage=https://github.com/fmz200/wool_scripts
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partY/YouXiAPP.sgmodule
-#!tg-channel=https://t.me/inaisi
+#!homepage=https://github.com/emby999/wool_scripts
+#!raw-url=https://github.com/emby999/wool_scripts/raw/main/Surge/module/split/partY/YouXiAPP.sgmodule
 #!date=2026-11-11 21:17:23
 #############################################
 
@@ -24,7 +21,7 @@
 ^https?:\/\/api\.ulife\.group\/auth\/account\/entrance data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-悠洗APP = type=http-response, pattern=^https?:\/\/api\.ulife\.group\/market\/homeIconDetail\/list\/v7, script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/yx.js, requires-body=true, timeout=60
+悠洗APP = type=http-response, pattern=^https?:\/\/api\.ulife\.group\/market\/homeIconDetail\/list\/v7, script-path=https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/yx.js, requires-body=true, timeout=60
 
 [MITM]
 hostname = %APPEND% api.ulife.group

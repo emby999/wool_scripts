@@ -1,12 +1,3 @@
-/**
- * @author fmz200
- * @function 阅读财新APP会员文章，需要去某宝购买会员卡密
- * @date 2023-11-22 18:30:13
- *
- * hostname = mappsv5.caixin.com
- * [rewrite_local]
- * https://mappsv5\.caixin\.com/articlev5/(\d+)/(\d+)\.html url script-response-body caixin.js
- */
 
 let req_url = $request.url;
 let rsp_body = $response.body;

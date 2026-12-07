@@ -4,7 +4,7 @@
 
 [rewrite_local]
 # Enpass Password Manager解锁订阅 //license.enpass.io
-^https?:\/\/license\.enpass\.io\/api\/v1\/subscription\/me  url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/Enpass/enpass.js
+^https?:\/\/license\.enpass\.io\/api\/v1\/subscription\/me  url script-response-body https://raw.githubusercontent.com/emby999/wool_scripts/main/Scripts/Enpass/enpass.js
 
 [mitm]
 hostname = license.enpass.io

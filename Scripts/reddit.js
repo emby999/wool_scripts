@@ -1,9 +1,3 @@
-/**
- * @author fmz200
- * @function Reddit过滤推广，关NSFW提示
- * @date 2024-01-2 17:01:00
- * @quote xream
- */
 
 let body;
 try {

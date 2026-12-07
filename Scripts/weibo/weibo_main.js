@@ -1,9 +1,3 @@
-/**
- * @auther @fmz200
- * @function 微博去广告
- * @date 2025-12-16 21:33:23
- * @quote zmqcherish
- */
 
 const version = 'v20240515.1';
 

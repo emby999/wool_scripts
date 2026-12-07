@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 微博网页版广告
- * @date 2025-07-31 18:39:08
- */
 
 let url = $request.url;
 let body = $response.body;

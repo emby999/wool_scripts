@@ -128,7 +128,6 @@ if (url.includes("/answers/v2/") || url.includes("/articles/v2/")) {
 } else if (url.includes("/topstory/hot-lists/everyone-seeing")) {
   // 热榜信息流
   if (obj?.data?.data?.length > 0) {
-    // 合作推广
     obj.data.data = obj.data.data.filter((i) => !i.target?.metrics_area?.text?.includes("合作推广"));
   }
 } else if (url.includes("/topstory/hot-lists/total")) {
@@ -151,7 +150,6 @@ if (url.includes("/answers/v2/") || url.includes("/articles/v2/")) {
           // 直播内容
           return false;
         } else if (i.extra?.type === "zvideo") {
-          // 推广视频
           let videoUrl = i.common_card.feed_content.video.customized_page_url;
           let videoID = getUrlParamValue(videoUrl, "videoID");
           if (videoID) {

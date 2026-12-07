@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 什么值得买去广告
- * @date 2025-06-04 09:11:00
- */
 
 let requestUrl = $request.url;
 let responseBody = $response.body;

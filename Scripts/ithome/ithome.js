@@ -1,18 +1,3 @@
-/**
- * IT之家去广告
- * 
- * @author 奶思
- * @since 2026-06-01 18:17:00
- * 
- * 
- * =========== QuanX ===========
- [rewrite_local]
- ^https:\/\/napi\.ithome\.com\/api\/(news\/index|topmenu\/getfeeds) url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ithome/ithome.js
- ^https:\/\/napi\.ithome\.com\/api\/news\/indexv2\/iphone\/927 url script-response-body https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ithome/ithome.js
-
- [mitm]
- hostname = napi.ithome.com
- */
 
 const url = $request.url;
 if (!$response.body) $done({});

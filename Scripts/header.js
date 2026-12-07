@@ -74,7 +74,6 @@ if (url.includes("/amdc/mobileDispatch")) {
     }
   }
 } else if (url.includes("/sec.sginput.qq.com/q")) {
-  // 搜狗输入法候选词推广
   if (isQuanX) {
     if (contype === "application/octet-stream") {
       $done({ status: "HTTP/1.1 404 Not Found" });

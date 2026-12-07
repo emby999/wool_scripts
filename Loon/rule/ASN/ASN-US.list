@@ -1,10 +1,7 @@
-#!name=奶思🍒ASN.US
 #!desc=美国地区的ASN，大约18880条，选择你需要分流到的策略组
-#!author=奶思
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/NaiSi_01.png
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/ASN/ASN-US.list
-#!tg-channel=https://t.me/inaisi
+#!homepage=https://github.com/emby999/wool_scripts
+#!icon=https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/author/NaiSi_01.png
+#!raw-url=https://github.com/emby999/wool_scripts/raw/main/Loon/rule/ASN/ASN-US.list
 #!date=2024-06-02 15:15:00
 #############################################
 

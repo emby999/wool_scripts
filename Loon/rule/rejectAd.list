@@ -1,11 +1,8 @@
 #!name=广告拦截合集-规则
 #!desc=(F)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装APP，拦截广告才会生效！可以配置到规则或者插件
-#!author=奶思
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/gif/naisi-01.gif
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/rejectAd.list
-#!tg-channel=https://t.me/inaisi
-#!tag = 去广告, fmz200
+#!homepage=https://github.com/emby999/wool_scripts
+#!icon=https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/gif/naisi-01.gif
+#!raw-url=https://github.com/emby999/wool_scripts/raw/main/Loon/rule/rejectAd.list
 #!system = iOS, iPadOS
 #!system_version =
 #!loon_version =

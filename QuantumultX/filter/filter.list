@@ -1,10 +1,8 @@
 #!name=广告拦截合集-不要设置策略偏好
 #!desc=(F)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装APP，拦截广告才会生效！
-#!author=奶思
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/gif/naisi-01.gif
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/QuantumultX/filter/filter.list
-#!tg-channel=https://t.me/inaisi
+#!homepage=https://github.com/emby999/wool_scripts
+#!icon=https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/gif/naisi-01.gif
+#!raw-url=https://github.com/emby999/wool_scripts/raw/main/QuantumultX/filter/filter.list
 #!date=2026-06-04 17:17:00
 #!support=约9760行
 #############################################

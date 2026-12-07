@@ -18,16 +18,16 @@
 >>3、认真仔细看图片点的是哪里‼️
 
 ## 配置开始
-### 1、前往配置文件仓库复制全局配置文件raw路径备用，俗称`小白配置/懒人配置`，此处以[@本仓库](https://github.com/fmz200/wool_scripts/tree/main/QuantumultX)为例。
+### 1、前往配置文件仓库复制全局配置文件raw路径备用，俗称`小白配置/懒人配置`，此处以[@本仓库](https://github.com/emby999/wool_scripts/tree/main/QuantumultX)为例。
 > **关于配置文件和脚本都在本地/自己手机里的情况，大同小异，我们有时间再说**
 
-#### 1.1 进入本项目的配置文件目录，点击配置文件，如下图，[点击这里直达](https://github.com/fmz200/wool_scripts/tree/main/QuantumultX/config)
+#### 1.1 进入本项目的配置文件目录，点击配置文件，如下图，[点击这里直达](https://github.com/emby999/wool_scripts/tree/main/QuantumultX/config)
 ![img.png](../pic/quanX/how-to-use-00.png)
 
 #### 1.2 点击raw获取配置文件路径，如下图
 ![img.png](../pic/quanX/how-to-use-00-01.png)
 
-#### 1.3 复制raw地址，如下图，你也可以直接复制 [这个链接](https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/config/QuanX.conf)
+#### 1.3 复制raw地址，如下图，你也可以直接复制 [这个链接](https://raw.githubusercontent.com/emby999/wool_scripts/main/QuantumultX/config/QuanX.conf)
 ![img.png](../pic/quanX/how-to-use-00-02.png)
 
 ### 2、Quan X主界面，点击`右下角风车`，然后弹出界面下拉至 `配置文件` 区域，点击 `下载配置`，将上一步复制的地址粘贴到弹出窗口，然后点右上角✅确定
@@ -64,7 +64,6 @@
 > 
 > 2️⃣ 如果提示`404`，那就是文件不存在，等待作者更新即可。如果出现`请求超时`，那一般就是网络原因，可以更换节点再试一次。
 > 
-> 3️⃣ 如果还不知道怎么解决，可以进群交流，[点击这里](https://t.me/lanjieguanggao)加入苹果IOS去广告交流。
 
 ![img.png](../pic/quanX/how-to-use-21.png)
 
@@ -101,7 +100,6 @@
 ### 用内置 iPerf 测隧道
 
 1. 打开 Quantumult X 的工具页，进入 iPerf。服务端和客户端可以同时开，先启动服务端。
-2. 客户端地址填 `localtest.me`（这个域名会解析到 `127.0.0.1`）。959 起主机会记住用过的地址，960 起客户端可以设置并行流。
 3. 在 `[filter_local]` 临时启用 `ip-cidr, 127.0.0.0/8, direct`，让客户端流量经过 Quantumult X 隧道回到本机服务端。`QuanX.conf` 里这条规则以分号注释着，测速时去掉行首分号，测完加回去。
 4. 如果 `[dns]` 里已有 `circumvent-ipv4-answer` 且包含 `127.0.0.1`，测速前先从该项去掉 `127.0.0.1`。本仓库的懒人配置没有这项，不要为了测速新增。
 

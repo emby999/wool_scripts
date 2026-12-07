@@ -1,11 +1,3 @@
-/**
- * @auther @fmz200
- * @function 斗鱼鱼吧签到
- * @date 2024-01-15 21:00:00
- * @quote lowking
- * @source https://raw.githubusercontent.com/lowking/Scripts/master/douyu/yubaSign.js
- * @tips 打开https://yuba.douyu.com/homepage/hotwbs并登陆，打开获取cookie，刷新页面，提示获取鱼吧关注列表成功🎉
- */
 
 const lk = new ToolKit(`斗鱼鱼吧签到`, `DouyuYubaSign`)
 const config = {

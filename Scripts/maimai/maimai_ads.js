@@ -1,8 +1,3 @@
-/**
- * 脉脉去广告
- * 移除开屏广告、信息流广告、横幅推广、相关帖子推荐。
- * 2024-08-18 00:53:34
- */
 const url = $request.url;
 let obj = JSON.parse($response.body);
 

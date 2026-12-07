@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @function 奇瑞汽车App签到
- * @date 2025-06-04 10:00:00
- */
 const $ = new Env("奇瑞汽车App签到");
 const isNode = $.isNode();
 const notify = isNode ? require('../qinglong/sendNotify') : '';

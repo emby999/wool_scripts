@@ -37,7 +37,7 @@ const CONFIG = {
   // 唯一目标文件：重写与分流统一写入 rewrite.snippet
   outputFile: path.join(baseDir, 'QuantumultX', 'rewrite', 'rewrite.snippet'),
   dbPath: path.join(baseDir, 'db', 'inaisi.db'),
-  repoRawBase: 'https://github.com/fmz200/wool_scripts/raw/main/QuantumultX/rewrite/split',
+  repoRawBase: 'https://github.com/emby999/wool_scripts/raw/main/QuantumultX/rewrite/split',
   splitRelPath: 'QuantumultX/rewrite/split',
   rawCol: 'quanx_raw_url',
   importCol: 'quanx_import_url',
@@ -51,9 +51,9 @@ const CONFIG = {
     '#!name=广告拦截合集-重写',
     '#!desc=(支持约730款APP/小程序)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装拦截广告才会生效！',
     '#!author=奶思',
-    '#!homepage=https://github.com/fmz200/wool_scripts',
-    '#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/gif/naisi-01.gif',
-    '#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/QuantumultX/rewrite/rewrite.snippet',
+    '#!homepage=https://github.com/emby999/wool_scripts',
+    '#!icon=https://raw.githubusercontent.com/emby999/wool_scripts/main/icons/gif/naisi-01.gif',
+    '#!raw-url=https://github.com/emby999/wool_scripts/raw/main/QuantumultX/rewrite/rewrite.snippet',
     '#!tg-channel=https://t.me/inaisi',
     '#!date={date}'
   ]

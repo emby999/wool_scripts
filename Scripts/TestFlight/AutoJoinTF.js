@@ -1,14 +1,3 @@
-/**
- @author fmz200
- @function 获取自动加入TF需要的信息，修改数据存储形式，支持大部分代理工具包括 QX，Loon，Surge，Egern，Stash，ShadowRocket，青龙
- @date 2025-09-06 20:00:00
- @quote https://raw.githubusercontent.com/DecoAri/JavaScript/main/Surge/Auto_join_TF.js
-
- 具体使用步骤
- 1、先获取需要的账户信息
- 2、添加定时任务
-  0 0/3 * * * ? https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/TestFlight/AutoJoinTF.js
-*/
 
 const $ = new Env('自动加入TestFlight');
 const isNode = $.isNode();

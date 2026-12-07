@@ -1,17 +1,3 @@
-/**
- * 作者：@fmz200
- * 日期：2024-09-09 23：00
- * 作用：定时获取小姐姐的视频链接，长按通知可直接观看，点击通知即可跳转
- * 配置：可以订阅task脚本，也可以添加下方配置
- * 
- * QX使用：
- * [task_local]
- * 18 0 8-22 * * ? https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/douyin/my_girl_video.js, tag=小姐姐视频, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/others/18Plus.png, enabled=true
- * 
- * Loon使用：
- * [Script]
- * cron "18 0 8-22 * * ?" script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/douyin/my_girl_video.js, timeout=300, tag=小姐姐视频, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/others/18Plus.png, enable=true
- */
 
 const $ = new Env("小姐姐视频");
 

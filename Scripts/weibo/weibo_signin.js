@@ -1,12 +1,3 @@
-/**
- * @author @fmz200
- * @date 2025-05-06 17:32
- * @function 微博每日签到，积分多了可以兑换现金
- * 
- * Loon：
- * [Script]
- * cron "0 8 * * *" script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_signin.js, timeout=60, tag=微博每日签到, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png
- */
 
 const $ = new Env("微博签到");
 

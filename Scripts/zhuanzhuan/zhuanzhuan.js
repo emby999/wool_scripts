@@ -1,8 +1,3 @@
-/**
- * @author fmz200
- * @date 2023-11-30 21:50:13
- * @function 转转APP净化+去广告
- */
 
 let url = $request.url;
 let responseBody = $response.body;
