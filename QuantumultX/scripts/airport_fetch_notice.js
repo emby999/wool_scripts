@@ -1,8 +1,3 @@
-/**
- * 获取机场公告
- * airport_fetch_notice.js
- * 0 11 * * *
- */
 
 const $ = new Env("获取机场公告");
 

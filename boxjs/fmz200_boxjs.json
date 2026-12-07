@@ -482,19 +482,19 @@
     },
     {
       "id": "_airport_notice",
-      "name": "获取机场公告",
+      "name": "获取公告",
       "keys": [
         "url_airport",
         "email_airport",
         "password_airport"
       ],
       "descs_html": [
-        "按提示填写机场地址和用户名密码，运行脚本获取机场的通知"
+        "按提示填写地址和用户名密码，运行脚本获取的通知"
       ],
       "settings": [
         {
           "id": "url_airport",
-          "name": "你的机场地址，例如 www.brd.life",
+          "name": "你的地址，例如 www.brd.life",
           "val": "",
           "desc": "",
           "type": "textarea",
