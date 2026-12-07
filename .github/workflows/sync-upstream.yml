@@ -27,7 +27,7 @@ jobs:
         run: |
           python3 - <<'PYEOF'
           import os, json
-          BANNED = ["奶思", "t.me", "telegram", "TG群", "交流群", "推广", "打赏", "赞助", "频道", "fmz200"]
+          BANNED = ["奶思", "t.me", "telegram", "TG群", "交流群", "推广", "打赏", "赞助", "频道", "fmz200", "机场"]
           OLD = "fmz200/wool_scripts"
           NEW = "emby999/wool_scripts"
           SKIP_DIRS = {".git", ".github"}
