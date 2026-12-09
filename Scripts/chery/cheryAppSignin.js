@@ -1,12 +1,3 @@
-/**
- * @author fmz200
- * @function 奇瑞汽车App签到
- * @date 2026-12-09 18:52:03
- * App 3.8.x 起请求带 encryptflag=true。
- * query 和 POST body 先做 AES-256-CBC（key 固定，随机 IV 拼在密文前），
- * 再把 Base64 里的 + 换成 -，作为 encryptParam / body。
- * fmz200_chery_account 里的 access_token 改为 App 内 32 位 token（Authorization 去掉 Bearer），旧 JWT 会鉴权失败。
- */
 const $ = new Env("奇瑞汽车App签到");
 const isNode = $.isNode();
 const notify = isNode ? require('../qinglong/sendNotify') : '';

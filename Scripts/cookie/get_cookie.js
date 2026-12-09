@@ -141,12 +141,6 @@ try {
     }
   }
   
-  /**
-   * 奇瑞汽车App
-   * 手机APP进入"我的"页面，即可获取 token
-   * 3.8.x 起 URL 只有 encryptParam，access_token 在密文里，明文正则取不到
-   * @keyword fmz200_chery_account
-   */
   if (req_url.includes("/web/user/current/details?")) {
     const access_token = pickCheryAccessToken(req_url, req_headers);
     console.log(`获取到access_token：${access_token}`);
