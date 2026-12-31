@@ -1,9 +1,3 @@
-/**
- * @author fmz200
- * @function X(Twitter)网页版去广告
- * @since 2026-04-26 09:30:00
- * @date 2026-12-30 15:40:00
- */
 
 const $ = new Env("X(Twitter)网页版去广告");
 const reqUrl = typeof $request !== "undefined" && $request && $request.url ? $request.url : "";
